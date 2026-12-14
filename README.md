@@ -19,6 +19,7 @@ en **administration systèmes & réseaux, infrastructure, support** ou **cybers�
 |---|---|
 | **Réseaux** | Cisco IOS, Packet Tracer, VLAN, routage, adressage IPv4 |
 | **Systèmes** | Windows, Linux, virtualisation (VMware, Proxmox VE) |
+| **SOC / détection** | SIEM Elastic (Kibana, Fleet), KQL, règles de détection, MITRE ATT&CK, journaux Windows / Linux |
 | **Cybersécurité** | Kali Linux, Nmap, Metasploitable, TryHackMe |
 | **Outils** | Git / GitHub |
 
@@ -27,6 +28,14 @@ en **administration systèmes & réseaux, infrastructure, support** ou **cybers�
 ---
 
 ## 📂 Mes projets
+
+### 🛡️ SIEM Elastic — détection et investigation d'intrusion
+Déploiement d'un SIEM **Elastic** (Elastic Cloud, Kibana, agents Fleet) sur un poste Windows 11 et un serveur Ubuntu.
+- **Règles de détection** en KQL (requête et seuil), mappées sur **MITRE ATT&CK**, avec réglage d'un faux positif
+- **Investigation** d'une intrusion simulée à partir des seuls journaux : brute force SSH, comptes créés, persistance (cron, service Windows), effacement des journaux
+- **Fiche d'incident** : chronologie, IoC, plan de réponse
+
+➡️ *[Voir le dépôt](https://github.com/habirou-bani/siem-elastic)*
 
 ### 🔐 Home lab de cybersécurité
 Lab personnel monté de A à Z pour m'entraîner à l'attaque et à la défense dans un environnement isolé.
