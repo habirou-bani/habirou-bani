@@ -23,8 +23,6 @@ en **administration systèmes & réseaux, infrastructure, support** ou **cybers�
 | **Cybersécurité** | Kali Linux, Nmap, Metasploitable, TryHackMe |
 | **Outils** | Git / GitHub |
 
-
-
 ---
 
 ## 📂 Mes projets
