@@ -1,16 +1,63 @@
-## Hi there 👋
+# Bonjour, je suis Habirou BANI 👋
 
-<!--
-**habirou-bani/habirou-bani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Futur administrateur systèmes, réseaux et cybersécurité** — en dernière année de Bachelor (Bac+3, RNCP niveau 6) à l'**IMIE Paris**.
 
-Here are some ideas to get you started:
+🔎 **Je recherche** un **stage de fin d'études** (3 à 6 mois, dès février 2027) puis une **alternance** pour la rentrée 2027,  
+en **administration systèmes & réseaux, infrastructure, support** ou **cybersécurité (SOC N1)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧭 Mon parcours
+
+- 🎓 **Bachelor Administrateur systèmes, réseaux et cybersécurité** — IMIE Paris *(en cours)*
+- 🎓 **Licence professionnelle Informatique, réseaux et télécoms**
+- 💼 **Analyste technique** — QOTTO Bénin *(aujourd'hui Izili Bénin, groupe Izili)*
+
+## 🛠️ Compétences
+
+| Domaine | Outils et notions |
+|---|---|
+| **Réseaux** | Cisco IOS, Packet Tracer, VLAN, routage, adressage IPv4 |
+| **Systèmes** | Windows, Linux, virtualisation (VMware, Proxmox VE) |
+| **Cybersécurité** | Kali Linux, Nmap, Metasploitable, TryHackMe |
+| **Outils** | Git / GitHub, HTML |
+
+
+
+---
+
+## 📂 Mes projets
+
+### 🔐 Home lab de cybersécurité
+Lab personnel monté de A à Z pour m'entraîner à l'attaque et à la défense dans un environnement isolé.
+- **Matériel** : mini-PC Dell OptiPlex 5070 Micro (32 Go RAM) dédié à **Proxmox VE**, piloté depuis mon PC portable
+- **Réseau** : réseau virtuel **isolé** sous Proxmox, séparé du réseau domestique
+- **VM** : **Kali Linux** (attaquant) et **Metasploitable 2** (cible)
+- **Réalisé** : reconnaissance avec **Nmap**, première exploitation avec accès root sur la cible
+- **Prochaine étape** : architecture segmentée avec pare-feu (zone d'attaque, zone cibles, zone serveurs/défense)
+
+➡️ *[Voir le dépôt](https://github.com/habirou-bani/home-lab)*
+
+### 🌐 TP réseaux Cisco
+Recueil de mes travaux pratiques réseau, chacun documenté : objectif, topologie, plan d'adressage, configurations et vérifications.
+
+➡️ *[Voir le dépôt](https://github.com/habirou-bani/tp-reseaux-cisco)*
+
+### 🎯 TryHackMe
+Entraînement régulier en cybersécurité (parcours **Pre Security** en cours), avec un carnet de notes par room.
+
+### 📊 mini-stat
+Exercice d'application réalisé en première année : une petite page web en HTML pour mettre en pratique les bases du développement web.
+
+➡️ *[Voir le dépôt](https://github.com/habirou-bani/mini-stat)*
+
+---
+
+## 📈 Statistiques GitHub
+
+![Stats](https://github-readme-stats.vercel.app/api?username=habirou-bani&show_icons=true&theme=tokyonight&locale=fr)
+
+## 📫 Me contacter
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/habirou-bani-gani-931b94242)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:habiroub@gmail.com)
