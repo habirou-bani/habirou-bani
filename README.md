@@ -20,7 +20,7 @@ en **administration systèmes & réseaux, infrastructure, support** ou **cybers�
 | **Réseaux** | Cisco IOS, Packet Tracer, VLAN, routage, adressage IPv4 |
 | **Systèmes** | Windows, Linux, virtualisation (VMware, Proxmox VE) |
 | **Cybersécurité** | Kali Linux, Nmap, Metasploitable, TryHackMe |
-| **Outils** | Git / GitHub, HTML |
+| **Outils** | Git / GitHub |
 
 
 
@@ -39,17 +39,16 @@ Lab personnel monté de A à Z pour m'entraîner à l'attaque et à la défense 
 ➡️ *[Voir le dépôt](https://github.com/habirou-bani/home-lab)*
 
 ### 🌐 TP réseaux Cisco
-Recueil de mes travaux pratiques réseau, chacun documenté : objectif, topologie, plan d'adressage, configurations et vérifications.
+4 travaux pratiques sous Packet Tracer, chacun documenté (topologie, plan d'adressage, configurations expliquées, vérifications) :
+- **DHCP** sur routeur et **routage statique** entre 2 sites
+- **Routage statique** entre 3 routeurs en triangle
+- **Routage dynamique RIP** sur la même topologie, comparé au statique
+- **RIPv2** entre 4 routeurs en anneau, avec redondance
 
 ➡️ *[Voir le dépôt](https://github.com/habirou-bani/tp-reseaux-cisco)*
 
 ### 🎯 TryHackMe
 Entraînement régulier en cybersécurité (parcours **Pre Security** en cours), avec un carnet de notes par room.
-
-### 📊 mini-stat
-Exercice d'application réalisé en première année : une petite page web en HTML pour mettre en pratique les bases du développement web.
-
-➡️ *[Voir le dépôt](https://github.com/habirou-bani/mini-stat)*
 
 ---
 
