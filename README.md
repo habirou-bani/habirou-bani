@@ -17,7 +17,7 @@ en **administration systèmes & réseaux, infrastructure, support** ou **cybers�
 
 | Domaine | Outils et notions |
 |---|---|
-| **Réseaux** | Cisco IOS, Packet Tracer, VLAN, routage, adressage IPv4 |
+| **Réseaux** | Cisco IOS, Packet Tracer, VyOS, PNETLab, VLAN, OSPF, IPsec, adressage IPv4 |
 | **Systèmes** | Windows, Linux, virtualisation (VMware, Proxmox VE) |
 | **SOC / détection** | SIEM Elastic (Kibana, Fleet), KQL, règles de détection, MITRE ATT&CK, journaux Windows / Linux |
 | **Cybersécurité** | Kali Linux, Nmap, Metasploitable, TryHackMe |
@@ -26,6 +26,15 @@ en **administration systèmes & réseaux, infrastructure, support** ou **cybers�
 ---
 
 ## 📂 Mes projets
+
+### 🏢 AFRIVEST GROUP — architecture et sécurisation d'un SI multi-sites *(projet fil rouge, en cours)*
+Conception complète du SI d'un groupe de 450 personnes sur 3 sites (Abidjan, Dakar, Douala) après une attaque par ransomware.
+- **Segmentation** en 10 zones, **DMZ** entre deux paires de pare-feu de marques différentes, reverse proxy + WAF
+- **Interconnexion IPsec IKEv2** avec 2 chemins indépendants par filiale, **OSPF** multi-zones, filtrage en refus par défaut
+- **Sauvegarde 3-2-1-1-0** anti-ransomware, bastion d'administration + MFA, SIEM, RODC en filiale
+- Labo **PNETLab** (VyOS, Open vSwitch, Debian)
+
+➡️ *[Voir la présentation](https://github.com/habirou-bani/afrivest-architecture-si)*
 
 ### 🛡️ SIEM Elastic — détection et investigation d'intrusion
 Déploiement d'un SIEM **Elastic** (Elastic Cloud, Kibana, agents Fleet) sur un poste Windows 11 et un serveur Ubuntu.
